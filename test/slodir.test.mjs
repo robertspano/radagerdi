@@ -122,6 +122,7 @@ t('/skann', 'next');
 t('/gjafabref/abcdef0123456789', 'next');
 t('/sitemap.xml', 'rw /api/sitemap');
 t('/robots.txt', 'next');
+t('/2211060f62f3ca2fba442412c5036c81.txt', 'next');   // IndexNow-lykill (Bing o.fl., sem ChatGPT leitar í): skráin sjálf, óbreytt
 t('/favicon.ico', 'next');
 t('/post/gamalt', 'rw /api/gone');
 t('/post/gamalt.html', 'rw /api/gone');
